@@ -1,0 +1,19 @@
+name: voice_notes_app
+description: Voice Notes App with Speech-to-Text
+publish_to: 'none'
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  speech_to_text: ^7.3.0
+  shared_preferences: ^2.1.0
+  intl: ^0.18.0
+
+flutter:
+  uses-material-design: true
